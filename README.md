@@ -96,7 +96,7 @@ The first dataset-generation run creates `mydataset/matern_cholesky.npy`, a cach
 
 ## FFDNN and FFBNN comparison implementations
 
-The FFDNN and FFBNN code in this repository is an **independent PyTorch implementation based on the published methodological description** of the comparison methods; it is not a redistribution of the original R source code.
+The FFDNN and FFBNN code in this repository is an independent PyTorch implementation developed with reference to the methodological description in Rao and Reimherr (2023).
 
 The methods are described in:
 
