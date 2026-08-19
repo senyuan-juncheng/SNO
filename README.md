@@ -100,8 +100,6 @@ The methods are described in:
 
 > A. R. Rao and M. Reimherr (2023). *Modern non-linear function-on-function regression*. Statistics and Computing, 33, 130. DOI: 10.1007/s11222-023-10299-z.
 
-Users of FFDNN or FFBNN should cite the original Rao and Reimherr paper in addition to any citation of this repository or the SNO paper.
-
 ## Reproducibility notes
 
 - NumPy and PyTorch random seeds are set from the command-line `--seed` argument.
