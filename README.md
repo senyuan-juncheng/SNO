@@ -27,8 +27,6 @@ This repository contains the implementation of the Separable Neural Operator (SN
 Python 3.10 or later is recommended.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
