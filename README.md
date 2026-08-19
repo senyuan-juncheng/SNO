@@ -100,12 +100,6 @@ The methods are described in:
 
 > A. R. Rao and M. Reimherr (2023). *Modern non-linear function-on-function regression*. Statistics and Computing, 33, 130. DOI: 10.1007/s11222-023-10299-z.
 
-## Reproducibility notes
-
-- NumPy and PyTorch random seeds are set from the command-line `--seed` argument.
-- The simulation scripts use CUDA automatically when it is available and otherwise use CPU.
-- Test prediction is based only on the observed input curves. The latent dense-grid input curves stored in generated datasets are retained for diagnostics and visualization and are not used as model inputs.
-
 ## License
 
 This source code is released under the MIT License. See `LICENSE`.
